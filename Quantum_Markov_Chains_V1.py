@@ -60,9 +60,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -2881,17 +2881,17 @@ Exact Subset Propagation | 5040 Paths per Combination
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54607375
 TEST       | NLL 16.54542804
-NEXT       | 07 08 11 23 26 33 34
+NEXT       | 07 x 11 y 26 z 34
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.55956548
 TEST       | NLL 16.54730928
-NEXT       | 08 16 21 22 23 35 39
+NEXT       | 08 x 21 y 23 z 39
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.56912853
 TEST       | NLL 16.55018217
-NEXT       | 02 07 08 11 23 26 34
+NEXT       | 02 x 08 y 23 z 34
 
 ==================================================================
 """
